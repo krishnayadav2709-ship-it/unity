@@ -1,0 +1,43 @@
+<div class="news-section">
+
+  <div class="header">
+    <h2>Latest from Unity</h2>
+    <div class="dots">
+    <span *ngFor="let s of slides; let i=index"
+    [class.active]="i==currentIndex"></span>
+  </div>
+
+
+    <div class="controls">
+      <button (click)="prev()">←</button>
+      <button (click)="next()">→</button>
+    </div>
+  </div>
+
+  <div class="slider-container">
+    
+
+    <div class="slider"
+    [style.transform]="'translateX(-' + currentIndex * 60 + '%)'">
+
+      <div class="card" *ngFor="let item of slides">
+
+        <img [src]="item.image">
+
+        <div class="card-content">
+          <h3>{{item.title}}</h3>
+          <p>{{item.desc}}</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- <div class="dots">
+    <span *ngFor="let s of slides; let i=index"
+    [class.active]="i==currentIndex"></span>
+  </div> -->
+
+</div> 

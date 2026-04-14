@@ -1,0 +1,64 @@
+.main{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+    margin-top: 100px;
+
+}
+.vd{
+    margin-top: -20px;
+    height: 450px;
+    width: 860px;
+    background-color: white;
+    margin-left: 15px;
+    background-image: url('k1.jpg');
+    background-size:cover;
+}
+.dt{
+     margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+    width: 38%;
+    background-color:rgb(0, 0, 0);
+}
+.dt1{
+   
+    font-size: 3.8rem;
+    color: white;
+    margin-top: -160px;
+    margin-left: 20px;
+    
+}
+.dt2{
+    margin-top: 50px;
+    font-size: 1.2rem;
+    width: 400px;
+    color: white;
+}
+#but{
+    border: 2px solid rgb(46, 72, 167);
+     margin-top: 50px;
+    color: white;
+    /* border: none; */
+    font-family:serif;
+    font-weight: bolder;
+    background: linear-gradient(to right, white 50%, #000000 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+
+    transition: all 0.7s ease;
+    height: 50px;
+    width: 200px;
+    font-size: larger;
+    border-radius: 20px;
+}
+#but:hover{
+  background-position: left bottom;
+  color: black;
+}

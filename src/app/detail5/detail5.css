@@ -1,0 +1,88 @@
+.main{
+    height: 500px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    gap: 10px;
+    overflow: hidden;
+    margin-top: 100px;
+
+}
+.vd{
+    height: 450px;
+    width: 58%;
+    background-color: white;
+    margin-left: 15px;
+    background-image: url('d5.jpg');
+    background-size: cover;
+}
+.dt{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+    width: 38%;
+    background-color:black;
+}
+video{
+     height: 450px;
+  width: 100%;
+    object-fit: cover;
+   
+   
+
+}
+.dt1{
+    font-size: 4rem;
+    color: white;
+    margin-top: -160px;
+    
+}
+.dt2{
+    margin-top: 50px;
+    font-size: 1.2rem;
+    width: 400px;
+    color: white;
+}
+#but{
+     margin-top: 50px;
+  border: 2px solid rgb(46, 72, 167);
+     margin-top: 50px;
+    color: white;
+    /* border: none; */
+    font-family:serif;
+    font-weight: bolder;
+    background: linear-gradient(to right, white 50%, #000000 50%);
+    background-size: 200% 100%;
+    background-position: right bottom;
+
+    transition: all 0.7s ease;
+    height: 50px;
+    width: 200px;
+    font-size: larger;
+    border-radius: 20px;
+}
+#but:hover{
+  background-position: left bottom;
+  color: black;
+}
+.detail{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    align-items: center;
+}
+.m{
+    font-size: 4rem;
+}
+.d{
+    margin-top: 30px;
+    width: 1130px;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.748);
+}

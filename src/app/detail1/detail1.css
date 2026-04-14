@@ -1,0 +1,78 @@
+.news-section{
+color:white;
+padding:60px;
+background:#000;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.slider-container{
+  margin-top: 50px;
+overflow:hidden;
+}
+
+.slider{
+display:flex;
+transition:0.5s ease;
+}
+
+.card{
+min-width:50%;
+display:flex;
+gap:20px;
+background:#111;
+border-radius:12px;
+padding:20px;
+margin-right:20px;
+}
+
+.card img{
+width:200px;
+border-radius:10px;
+}
+
+.card-content{
+flex:1;
+}
+
+.controls button{
+background:none;
+border:1px solid #555;
+color:white;
+padding:10px 15px;
+border-radius:50%;
+cursor:pointer;
+margin-left:10px;
+font-weight: bolder;
+}
+
+.controls button:hover{
+  background-color: rgb(0, 200, 255);
+
+}
+
+.dots{
+text-align:center;
+margin-top:20px;
+}
+
+.dots span{
+height:8px;
+width:8px;
+background:#666;
+display:inline-block;
+margin:5px;
+border-radius:50%;
+}
+
+.dots .active{
+background:white;
+}
+p{
+  margin-top: 15px;
+}

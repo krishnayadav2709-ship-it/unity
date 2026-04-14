@@ -1,0 +1,51 @@
+<footer class="footer">
+
+  <!-- Top Section -->
+  <div class="footer-top">
+    
+    <!-- Language -->
+    <div class="language">
+      <h4>Language</h4>
+      <div class="lang-list">
+        <span *ngFor="let lang of languages">{{ lang }}</span>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="social">
+      <h4>Social</h4>
+      <div class="icons">
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-x-twitter"></i>
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-reddit"></i>
+      </div>
+    </div>
+
+    <!-- Currency -->
+    <div class="currency">
+      <h4>Currency</h4>
+      <select>
+        <option>USD</option>
+        <option>EUR</option>
+        <option>INR</option>
+      </select>
+    </div>
+
+  </div>
+
+  <hr />
+
+  <!-- Bottom Links -->
+  <div class="footer-links">
+
+    <div class="column" *ngFor="let section of sections">
+      <h4>{{ section.title }}</h4>
+      <a *ngFor="let item of section.links">{{ item }}</a>
+    </div>
+
+  </div>
+
+</footer>
